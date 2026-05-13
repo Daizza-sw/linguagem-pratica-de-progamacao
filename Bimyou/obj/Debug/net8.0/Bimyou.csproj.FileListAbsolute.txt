@@ -1,0 +1,14 @@
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.AssemblyInfoInputs.cache
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.AssemblyInfo.cs
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.csproj.CoreCompileInputs.cache
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\bin\Debug\net8.0\Bimyou.exe
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\bin\Debug\net8.0\Bimyou.deps.json
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\bin\Debug\net8.0\Bimyou.runtimeconfig.json
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\bin\Debug\net8.0\Bimyou.dll
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\bin\Debug\net8.0\Bimyou.pdb
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.dll
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\refint\Bimyou.dll
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.pdb
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\Bimyou.genruntimeconfig.cache
+C:\Users\11546.115\Downloads\GAAAh\Bimyou\obj\Debug\net8.0\ref\Bimyou.dll
